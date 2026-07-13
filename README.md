@@ -1,1 +1,1 @@
-# v.12.2
+# ai-detail-page-platform-v7
